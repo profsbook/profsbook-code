@@ -1,0 +1,8 @@
+SHORT, Fri 11 Dec, 7:00 pm: sliding windows (YouTube 774rDAXjsBU already scheduled)
+File: 01-deepconvlstm/short_sliding_windows.mp4, cover short_sliding_windows_cover.jpg
+CAPTION:
+Your smartwatch records data nonstop, so how does an AI read a stream that never ends? It cuts the stream into small, overlapping pieces called sliding windows, and each window becomes one example the model can classify. In the DeepConvLSTM paper (Ordóñez and Roggen, 2016), each window was half a second long and moved forward a quarter of a second at a time.
+
+Full paper breakdown and free PyTorch code on the ProfsBook YouTube channel (link in bio).
+
+#MachineLearning #Wearables #DeepLearning #SensorData #AI
