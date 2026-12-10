@@ -1,7 +1,7 @@
 # 04 · Build an AI agent from scratch in Python (no frameworks): ReAct
 
 Code for the ProfsBook video **"Build an AI Agent From Scratch in Python (No Frameworks) | ReAct Explained + Free Code"**
-Video: link coming soon
+Video: https://www.youtube.com/watch?v=is1Mwnd1If4 (live Sun 13 Dec)
 
 One file, about 200 lines, standard library only. No LangChain, no LlamaIndex, no agent framework.
 
