@@ -1,0 +1,85 @@
+LONG VIDEO, Sun 13 Dec, 7:00 pm (YouTube + Facebook). Needs the user's "approved".
+File: 04-react-agent/ProfsBook_AI_Agent_From_Scratch_ReAct.mp4 (11:41), thumbnail 04-react-agent/ProfsBook_AI_Agent_From_Scratch_thumbnail_1280x720.png
+
+TITLE:
+Build an AI Agent From Scratch in Python (No Frameworks) | ReAct + Free Code
+Other options:
+- AI Agents Explained: Build a ReAct Agent in 200 Lines of Python (Free Code)
+- How AI Agents Work: The ReAct Paper Explained and Built in Python (Free Code)
+- I Built an AI Agent With No Framework, Just a Loop (ReAct, Free Code)
+- ReAct Explained: Build an AI Agent From Scratch Without LangChain (Free Code)
+
+PLAYLIST: Research Papers Explained + Code (PLGCn4PJ5DhTs), also AI Explained Simply (PLD2W78DkTKC0)
+
+DESCRIPTION:
+Build an AI agent from scratch in Python, with no LangChain and no agent framework. The whole agent is about 200 lines of plain Python, and it is based on the ReAct paper (Yao et al., ICLR 2023), where reasoning and tool use happen in one loop.
+
+First I explain what an AI agent is and the problem ReAct solved. Then I go through the paper's results, including why it fails. Then we build the agent line by line: the tools, the prompt, the model, and the loop. You can run it with a free mock model, with Ollama on your own laptop, or with any OpenAI-style API.
+
+Free code: https://github.com/profsbook/profsbook-code/tree/main/04-react-agent
+Paper: https://arxiv.org/abs/2210.03629
+
+Results from the paper (PaLM-540B, only a few examples in the prompt):
+ALFWorld household tasks: 71% success for ReAct, 45% for actions only, 37% for BUTLER
+WebShop online shopping: 40.0% for ReAct, 30.1% for actions only, 28.7% for IL + RL
+When chain of thought failed on HotpotQA, 56% of the failures were hallucination. For ReAct it was 0%.
+
+Chapters:
+00:00 The 200-line agent
+00:41 What an AI agent is
+01:22 The problem ReAct solved
+02:02 The ReAct idea
+02:48 The Apple Remote example
+03:37 Results: question answering
+04:34 Results: decision making
+05:30 Why ReAct fails
+06:14 Code: the tools
+07:05 Code: the prompt
+07:41 Code: plugging in a model
+08:32 Code: the loop
+09:24 Running the agent
+10:15 What frameworks add
+11:01 Try this next
+
+What tool would you add to this agent first? Tell me in the comments.
+
+Paper credit: Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan and Yuan Cao. ReAct: Synergizing Reasoning and Acting in Language Models. ICLR 2023.
+
+#AIAgents #Python #MachineLearning #LLM
+
+TAGS:
+ai agent from scratch, build ai agent python, react agent python, ai agents explained, react paper explained, llm agent tutorial, ai agent without langchain, python ai agent tutorial, ollama agent, how ai agents work
+
+
+SHORT 1, Sat 12 Dec, 7:00 pm: AI agents, explained simply (YouTube h5Zw9aRREjU already scheduled)
+File: 04-react-agent/ProfsBook_Short_ai-agents-basically.mp4, cover _cover.png
+CAPTION:
+What is an AI agent? A chatbot answers once, from memory. An agent works in a loop: it thinks about what to do, calls a tool like search or a calculator, reads the result, and repeats until it has the answer. This loop comes from the ReAct paper (2022), and on household tasks it reached 71% success where an older method reached 37%.
+
+I built one in 200 lines of plain Python. The full video and free code are on my channel.
+
+#AIAgents #AI #Python #MachineLearning
+
+
+SHORT 2, Sun 13 Dec, 12:00 pm: 3 checks before any ML model (YouTube KAiBEylkzuk already scheduled)
+File: 04-react-agent/ProfsBook_Short_3-checks-before-ml.mp4, cover _cover.png
+CAPTION:
+3 checks I do before I train any machine learning model, with real numbers from the Titanic data.
+1. Missing values: deck is 77% empty, and age is missing for 28% of third class but 6% of second class.
+2. Duplicates: 107 rows look identical, but they are different passengers.
+3. The target: only 38.4% survived, so a model that always says "no" is already 61.6% right. Your model has to beat that.
+
+Full EDA video and free notebook on my channel.
+
+#DataScience #MachineLearning #Python #DataAnalysis
+
+
+CAROUSEL, Sat 12 Dec, 12:00 pm (Instagram create_carousel_post + Facebook create_multi_photo_post with photos=[{"image_url": ...}])
+Files: 04-react-agent/ProfsBook_Agent_Buzzwords_carousel_1.jpg ... _6.jpg
+CAPTION:
+AI agent buzzwords explained simply: agent, loop, tools, tool calling, memory, context window, harness and guardrails. Slide 5 puts all of them in one picture. An agent is a language model in a loop with tools and memory, and the harness is the code around it that keeps it running safely.
+
+I built a ReAct agent in 200 lines of Python with no framework. Full video and free code: link in bio.
+Save this for later.
+
+#AIAgents #AI #LLM #MachineLearning

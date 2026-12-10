@@ -1,0 +1,31 @@
+AI STUDY HACKS: remaining daily posts, 11 pm Sydney. Video: study/<id>.mp4, cover: study/<id>_cover.jpg
+
+Fri 11 Dec: 07-ai-detectors-truth
+Caption: I teach at a university, so here's my honest answer. AI detectors make mistakes. In one study, seven detectors flagged 61% of real essays by non-native English writers as AI (Liang et al., 2023). But teachers also notice when your writing style suddenly changes. Use AI for ideas, explanations and feedback on your drafts, not to write the whole assignment, and read your university's AI policy.
+Does your university allow AI?
+#AIDetector #ChatGPT #University #AcademicIntegrity #StudentLife
+
+Sat 12 Dec: 02-phd-ai-toolkit
+Caption: I'm doing a PhD in AI in Australia, and these are the three free tools I use every week. NotebookLM answers questions about my papers and points back to the sources. Consensus finds published studies for a research question. Zotero isn't AI, but it saves every paper and builds my reference list.
+Follow for part 2: tools for assignments.
+#PhDLife #AIForStudents #NotebookLM #Zotero #ResearchTools
+
+Sun 13 Dec: 04-lit-review-fast
+Caption: Literature reviews used to take me weeks. Now the first search takes minutes. Type your research question into Consensus in plain English and it shows what published studies found, with a link to each paper. Then open the papers and read them yourself, because AI only gives you a starting point.
+Share this with a Masters or PhD friend.
+#LiteratureReview #PhDLife #ResearchTools #AIForStudents #StudyHacks
+
+Mon 14 Dec: 05-slides-in-60s
+Caption: Presentation tomorrow and no slides? Write a short outline with a title, three points and a conclusion, then paste it into Gamma. It builds a designed deck in about a minute. The free plan gives you 400 credits once (they don't refill) and adds a watermark, so save them for decks that matter. Rewrite the slides in your own words before you present.
+Comment SLIDES for my outline prompt.
+#Presentation #GammaAI #AIForStudents #StudyHacks
+
+Tue 15 Dec: 08-check-ai-answers
+Caption: AI sounds confident even when it's wrong. Ask it for a source for every claim, then open the sources, because AI sometimes makes up papers that don't exist. Check any number against the original before you use it.
+Save this checklist.
+#ChatGPT #AIForStudents #FactCheck #StudyTips #StudyHacks
+
+Wed 16 Dec: 09-free-vs-paid-ai
+Caption: Most students don't need paid AI. The free versions of ChatGPT, Gemini and Claude can explain topics, quiz you and check your writing. Paid plans mostly add higher limits, bigger file uploads and newer models. Start free and upgrade only if you keep hitting limits, or use a student offer.
+Which AI do you use?
+#ChatGPT #Gemini #Claude #AIForStudents #StudyHacks
