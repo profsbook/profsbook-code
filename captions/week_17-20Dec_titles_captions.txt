@@ -1,0 +1,101 @@
+PROFSBOOK, THU 17 TO SUN 20 DEC (AI voice). Shorts at 12 pm, carousel and long video at 7 pm, Sydney time.
+
+
+SHORT, Thu 17 Dec, 12 pm: what-is-ml
+YOUTUBE TITLE: What Is Machine Learning? Explained Simply in 30 Seconds #shorts
+CAPTION:
+What is machine learning? In normal programming you write the rules yourself. In machine learning you give the computer examples with the answers, like emails marked spam or not spam, and it works out the rules by itself. Then it uses those rules on new emails it has never seen.
+
+Full beginner video on my channel.
+
+#MachineLearning #AI #LearnAI #DataScience
+
+
+SHORT, Fri 18 Dec, 12 pm: confusion-matrix
+YOUTUBE TITLE: My Model Is 79% Accurate, but Look Closer (Confusion Matrix) #shorts
+CAPTION:
+My Titanic model is 79.4% accurate on passengers it never saw. Sounds good, until you look at the confusion matrix. 86 passengers in the test set really survived, and the model found only 44 of them. It said the other 42 had died.
+
+Accuracy alone hides this. Always check where your model goes wrong.
+Free code: github.com/profsbook/profsbook-code
+
+#MachineLearning #DataScience #Python #ConfusionMatrix
+
+
+SHORT, Sat 19 Dec, 12 pm: what-is-embedding
+YOUTUBE TITLE: How AI Knows What You Mean: Embeddings Explained #shorts
+CAPTION:
+How does AI know that cat and dog are related? It turns every word into a list of numbers called an embedding. Words with similar meanings get similar numbers, so they sit close together. That's how AI search can find what you mean even when you use different words, and it's the engine behind RAG.
+
+#AI #Embeddings #LLM #MachineLearning
+
+
+SHORT, Sun 20 Dec, 12 pm: first-ml-model
+YOUTUBE TITLE: Train Your First Machine Learning Model in 7 Lines of Python #shorts
+CAPTION:
+Your first machine learning model in about 7 lines of Python. Load the Titanic data, pick the columns, keep 25% aside as a test set, train a decision tree and check the score. Mine got 79.4% on passengers it had never seen. Always guessing "died" gets 61.4%.
+
+Full step-by-step video tonight on my channel. Free code: github.com/profsbook/profsbook-code
+
+#Python #MachineLearning #DataScience #LearnPython
+
+
+CAROUSEL, Sat 19 Dec, 7 pm (Instagram + Facebook; post on LinkedIn yourself)
+CAPTION:
+Your first machine learning project in 6 steps, with real numbers from the Titanic data. Turn columns into numbers, keep a test set aside, compute a baseline, train a simple model, check the confusion matrix, then compare models on the same split. A random forest got 82.1% on passengers it never saw. Always guessing got 61.4%.
+
+Full video and free code: link in bio. Save this for your first project.
+
+#MachineLearning #DataScience #Python #LearnAI
+
+
+LONG VIDEO, Sun 20 Dec, 7 pm (YouTube + Facebook). Needs your "approved".
+
+TITLE:
+Machine Learning for Beginners: Train Your First Model in Python (Free Code)
+Other options:
+- Your First Machine Learning Model in Python, Step by Step (Free Code)
+- Machine Learning Tutorial for Beginners: Titanic Survival Prediction in Python (Free Code)
+- Train, Test and Evaluate Your First ML Model in Python (Beginner Tutorial + Free Code)
+
+PLAYLIST: AI Explained Simply
+
+DESCRIPTION:
+Train your first machine learning model in Python, step by step. We predict who survived the Titanic with a decision tree, and it gets 79.4% right on passengers it has never seen, against 61.4% for just guessing.
+
+I explain what machine learning is, then we build the whole workflow: choosing features, the train and test split, a baseline, training a decision tree, reading the confusion matrix, overfitting, feature importance, and a quick comparison with a random forest and logistic regression. Everything runs for free in Google Colab.
+
+Free code: https://github.com/profsbook/profsbook-code/tree/main/07-first-ml-model
+
+My results on 223 test passengers:
+Always guess "died" 61.4%
+Logistic regression 76.7%
+Decision tree (max depth 4) 79.4%
+Random forest 82.1%
+
+Chapters:
+00:00 Your first model
+00:38 What machine learning is
+01:19 The data
+02:04 Features
+02:41 Train and test split
+03:27 The baseline
+03:53 Training a decision tree
+04:40 How the tree picks a question
+05:20 The results
+05:49 Where the model is wrong
+06:35 Deeper is not better
+07:08 Other models
+07:53 What the model used
+08:25 Predicting new passengers
+08:53 Beginner mistakes
+09:29 Recap
+
+Can you beat 79.4% with the decision tree? Post your score in the comments.
+
+Dataset: the Titanic passenger data that ships with seaborn.
+
+#MachineLearning #Python #DataScience #MachineLearningForBeginners
+
+TAGS:
+machine learning for beginners, first machine learning model, python machine learning tutorial, titanic machine learning, decision tree python, train test split, confusion matrix explained, overfitting explained, scikit-learn tutorial, ml project for beginners
