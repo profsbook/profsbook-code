@@ -1,7 +1,7 @@
 # 07 · Machine learning for beginners: your first model in Python
 
 Code for the ProfsBook video **"Machine Learning for Beginners: Train Your First Model in Python (Free Code)"**
-Video: link coming soon
+Video: https://www.youtube.com/watch?v=9XNl19EAG5k
 
 Predict who survived the Titanic with a decision tree, step by step: features, train/test split, baseline, training, confusion matrix, overfitting, feature importance, and two other models for comparison.
 
