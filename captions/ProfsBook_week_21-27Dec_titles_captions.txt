@@ -1,0 +1,206 @@
+PROFSBOOK, MON 21 TO SUN 27 DEC (AI voice). Shorts at 12 pm, carousels and long videos at 7 pm, Sydney time.
+
+
+SHORT, Mon 21 Dec, 12 pm: what-is-a-token
+YOUTUBE TITLE: ChatGPT Has Never Read Your Words. It Reads Tokens #shorts
+CAPTION:
+ChatGPT has never read a word you typed. It reads tokens. A token is a small piece of text, about four characters in English. Your message is cut into tokens, each one becomes a number, and the model only ever sees the numbers. That's why AI limits are counted in tokens.
+
+Full beginner video on Wednesday.
+
+#ChatGPT #AI #LLM #LearnAI
+
+
+SHORT, Tue 22 Dec, 12 pm: why-ai-makes-things-up
+YOUTUBE TITLE: Why ChatGPT Makes Things Up (AI Hallucination Explained) #shorts
+CAPTION:
+Why does ChatGPT make things up? It was trained to predict the next word, not to check facts. A sentence can sound likely and still be false. My rule as a lecturer: ask for sources, then open every one. AI can invent paper titles that look completely real.
+
+#ChatGPT #AI #AIHallucination #LearnAI
+
+
+SHORT, Wed 23 Dec, 12 pm: mean-vs-median
+YOUTUBE TITLE: Mean vs Median: Why the Average Can Lie #shorts
+CAPTION:
+The average Titanic ticket cost £32.20. But half the passengers paid £14.45 or less. That's the median. A few tickets cost over £500 and they pull the average up. For salaries, house prices or anything with a few huge values, check the median first.
+
+#Statistics #DataAnalysis #DataScience #LearnData
+
+
+SHORT, Thu 24 Dec, 12 pm: sql-group-by
+YOUTUBE TITLE: If You Learn One SQL Query, Learn GROUP BY #shorts
+CAPTION:
+If you learn one SQL query, learn GROUP BY. It splits your rows into groups and gives you a summary for each. One query on the Titanic data shows 96.8% of first-class women survived, and only 13.5% of third-class men.
+
+Full SQL video tonight. Free practice database: github.com/profsbook/profsbook-code
+
+#SQL #DataAnalyst #LearnSQL #DataAnalysis
+
+
+SHORT, Fri 25 Dec, 12 pm: never-test-on-training-data
+YOUTUBE TITLE: Never Test Your Model on Training Data (98.5% vs 77.6%) #shorts
+CAPTION:
+I trained a decision tree on Titanic passengers. On its own training data it was 98.5% accurate. On passengers it had never seen, 77.6%. The first number is memory. The second is skill. Always keep a test set aside and report only the test score.
+
+Free code: github.com/profsbook/profsbook-code
+
+#MachineLearning #DataScience #Python #LearnAI
+
+
+SHORT, Sat 26 Dec, 12 pm: overfitting
+YOUTUBE TITLE: Overfitting Explained With One Decision Tree #shorts
+CAPTION:
+This is overfitting. Same Titanic decision tree, now limited to four levels. Training accuracy drops from 98.5% to 84.7%. On new passengers it goes up, from 77.6% to 79.4%. The unlimited tree memorised the training data. The simpler one learned the real pattern.
+
+#MachineLearning #Overfitting #DataScience #Python
+
+
+SHORT, Sun 27 Dec, 12 pm: rag-in-30-seconds
+YOUTUBE TITLE: RAG Explained in 30 Seconds: Make AI Answer From Your Documents #shorts
+CAPTION:
+A language model only knows what it saw in training, so it guesses about your documents. RAG fixes that: find the parts of your documents that match the question, give them to the model, and tell it to answer only from them. In the 2020 paper, people judged RAG more factual in 42.7% of cases, against 7.1% without it.
+
+Full video with free Python code tonight.
+
+#RAG #AI #LLM #Python
+
+
+CAROUSEL C1, Tue 22 Dec, 7 pm (Instagram + Facebook; post on LinkedIn yourself)
+CAPTION:
+How ChatGPT works in 6 steps, for complete beginners. Your words become tokens, it predicts the next token, it learned by guessing billions of times, attention tells it which words matter, people taught it what a helpful answer looks like, and it can still make things up. A 1.3B model trained with human feedback beat the 175B GPT-3 in people's ratings.
+
+Full video Wednesday: link in bio. Save this for later.
+
+#ChatGPT #AI #LLM #LearnAI
+
+
+CAROUSEL C2, Sat 26 Dec, 7 pm (Instagram + Facebook; post on LinkedIn yourself)
+CAPTION:
+SQL cheat sheet: the 10 queries I'd learn first as a data analyst, with real results from the Titanic data. SELECT, WHERE, ORDER BY, COUNT and AVG, missing values, GROUP BY, two-column groups, HAVING, CASE WHEN and JOIN.
+
+Free practice database and all 10 queries: link in bio. Save this before your next interview.
+
+#SQL #DataAnalyst #LearnSQL #DataAnalytics
+
+
+LONG VIDEO L1, Wed 23 Dec, 7 pm (YouTube + Facebook). Needs your "approved".
+
+TITLE:
+How ChatGPT Works: LLMs Explained Simply for Beginners
+Other options:
+- How Does ChatGPT Work? Large Language Models Explained in 6 Steps
+- ChatGPT Explained for Beginners: Tokens, Attention and Training
+
+PLAYLIST: AI Explained Simply
+
+DESCRIPTION:
+How does ChatGPT actually work? I explain large language models in 6 simple steps, with no maths: tokens, next-token prediction, pretraining, attention, human feedback, and why AI makes things up.
+
+You'll also see why a 1.3 billion parameter model beat the 175 billion parameter GPT-3 when people rated their answers, and four habits that get you better answers from any AI chatbot.
+
+Chapters
+0:00 A smaller model won
+0:33 Step 1: Tokens
+1:29 Step 2: Predicting the next token
+2:16 Why you get different answers
+3:05 Step 3: Pretraining
+4:15 Step 4: Attention
+5:38 Step 5: Human feedback (RLHF)
+6:58 Step 6: Why AI makes things up
+7:53 4 habits for better answers
+8:36 Try this yourself
+9:05 Recap
+
+Papers
+Vaswani et al., Attention Is All You Need (2017): https://arxiv.org/abs/1706.03762
+Ouyang et al., Training language models to follow instructions with human feedback (2022): https://arxiv.org/abs/2203.02155
+
+More free code: https://github.com/profsbook/profsbook-code
+
+#ChatGPT #LLM #AI #MachineLearning #LearnAI
+
+TAGS: how chatgpt works, chatgpt explained, large language models explained, llm for beginners, what is a token, attention mechanism, rlhf explained, ai hallucination, generative ai explained, transformer explained
+
+
+LONG VIDEO L2, Thu 24 Dec, 7 pm (YouTube + Facebook). Needs your "approved".
+
+TITLE:
+SQL for Beginners: 10 Queries Every Data Analyst Uses (Free Practice Database)
+Other options:
+- Learn SQL in 10 Minutes: 10 Queries for Data Analysts (Free Practice Database)
+- SQL Tutorial for Beginners: The 10 Queries I Use Most (Free Code)
+
+PLAYLIST: Data Careers
+
+DESCRIPTION:
+The 10 SQL queries every data analyst uses, explained for beginners on a real database: the Titanic passenger list. SELECT, WHERE, ORDER BY, COUNT and AVG, missing values, GROUP BY, HAVING, CASE WHEN and JOIN, every result shown on screen.
+
+I also cover the order SQL runs your query in, three mistakes beginners make (= NULL, whole-number division, and case-sensitive text), and practice questions with answers.
+
+Chapters
+0:00 One line of SQL
+0:35 What SQL is
+1:37 1. SELECT and LIMIT
+2:02 2. WHERE
+2:26 3. ORDER BY
+2:45 4. COUNT, AVG, SUM
+3:17 5. Missing values
+3:47 6. GROUP BY
+4:13 7. GROUP BY two columns
+4:37 8. HAVING
+4:59 9. CASE WHEN
+5:31 10. JOIN
+6:05 The order SQL runs in
+6:31 3 beginner mistakes
+7:28 Practice questions
+8:00 Practice answers
+8:57 SQL in a real job
+9:25 Recap
+
+Free practice database and all queries (Python + SQLite, nothing to install): https://github.com/profsbook/profsbook-code/tree/main/05-sql-basics
+
+#SQL #LearnSQL #DataAnalyst #DataAnalysis #SQLForBeginners
+
+TAGS: sql for beginners, sql tutorial, learn sql, sql queries for data analyst, group by sql, sql join, sql having, case when sql, sqlite python, data analyst skills
+
+
+LONG VIDEO L3, Sun 27 Dec, 7 pm (YouTube + Facebook). Needs your "approved".
+
+TITLE:
+RAG Explained: Make AI Answer From Your Own Documents (Free Python Code)
+Other options:
+- Retrieval-Augmented Generation Explained Simply + Build It in Python (Free Code)
+- What Is RAG? The Paper Explained and Built From Scratch in Python (Free Code)
+
+PLAYLIST: Research Papers Explained + Code
+
+DESCRIPTION:
+RAG (Retrieval-Augmented Generation) lets an AI answer from your own documents instead of guessing. I explain the original 2020 paper by Lewis et al. and then build a RAG system from scratch in plain Python, with no frameworks.
+
+In the paper, a model that could look things up beat a model more than 15 times its size, and people judged its answers more factual in 42.7% of cases against 7.1%. In our version, the system answers questions about my other videos with citations, and says "I don't know" when the answer isn't there.
+
+Chapters
+0:00 Look it up first
+0:45 The problem with language models
+1:27 RAG in three steps
+2:06 The paper
+2:53 The results
+3:44 Swapping the book
+4:33 Code: the documents
+5:09 Code: indexing with TF-IDF
+6:05 Code: retrieval
+6:28 Code: generating the answer
+7:14 Running it
+7:57 Embeddings
+8:33 Where RAG goes wrong
+9:03 Try this next
+9:29 Recap
+
+Paper
+Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (NeurIPS 2020): https://arxiv.org/abs/2005.11401
+
+Free code: https://github.com/profsbook/profsbook-code/tree/main/06-rag-from-scratch
+
+#RAG #AI #LLM #Python #MachineLearning
+
+TAGS: rag explained, retrieval augmented generation, rag python, rag from scratch, rag tutorial, llm with your own documents, tf-idf python, ai chatbot documents, lewis 2020 rag paper, ollama rag
