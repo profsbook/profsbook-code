@@ -1,7 +1,7 @@
 # 06 · RAG from scratch in Python: make AI answer from your own documents
 
 Code for the ProfsBook video **"RAG Explained: Make AI Answer From Your Own Documents (Free Python Code)"**
-Video: link coming soon
+Video: https://www.youtube.com/watch?v=wj0xfPEgB-A
 
 One file, standard library only. No LangChain, no vector database.
 
