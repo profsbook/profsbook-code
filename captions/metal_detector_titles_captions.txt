@@ -1,0 +1,50 @@
+LONG VIDEO: AI metal detector direction finder (needs "approved")
+
+TITLE:
+AI Metal Detector: Which Way to Walk? 4 Magnetometers + IMU (Free Python Code)
+Other options:
+- Can AI Tell You Which Way to Find Metal? Magnetometers + IMU Explained (Free Code)
+- Build an AI Direction Finder for Your Metal Detector (Free Python Code)
+
+PLAYLIST: Sensors & Wearables Explained (PLZdrChIAQyjU)
+
+DESCRIPTION:
+A viewer on my IMU video is building a sensitive metal detector with 4 magnetometers and asked: can AI tell me if I'm walking the right way? This video answers that with the physics, the research, and free Python code that simulates his exact setup.
+
+You'll see why one magnetometer can't tell you which way to go (a buried object can make the field go up or down), how 4 magnetometers measure the gradient that points to the object, what an IMU adds, and how to train a model on 1-second sliding windows. In the simulation, 4 magnetometers got 85.4% on "closer or further", and adding the IMU raised "which way to turn" from 70.6% to 75.6%.
+
+Chapters
+0:00 A viewer's question
+0:47 How metal shows up
+1:56 The sign trap
+2:35 Why 4 magnetometers help
+3:39 What the IMU adds
+4:40 The AI plan
+5:24 Code: simulating a walk
+6:05 Code: windows and features
+6:48 The results
+8:07 What research does next
+9:15 Moving to real sensors
+10:04 Try this yourself
+10:31 Recap
+
+Free code: https://github.com/profsbook/profsbook-code/tree/main/08-metal-detector-ai
+
+Papers
+Myers, Lathrop & Lekic (2025). Enabling small anomaly detection using finite-difference magnetic gradiometry. Geophysics. https://doi.org/10.1190/geo2024-0005.1
+Fletcher et al. (2025). A low-power computer vision-based positioning system for a handheld landmine detector. Instruments. https://doi.org/10.3390/instruments9040027
+Gastaldo et al. (2026). A 2-D sensor network with AI models for the detection of magnetic anomalies. Sensors. https://doi.org/10.3390/s26030764
+Wu, Huang, Li & Deng (2021). Vector magnetic anomaly detection via an attention mechanism deep-learning model. Applied Sciences. https://doi.org/10.3390/app112311533
+
+All results in the video come from simulated data.
+
+#Magnetometer #IMU #MachineLearning #MetalDetecting #Python
+
+TAGS: metal detector ai, magnetometer array, magnetic gradiometer, imu sensor, metal detecting, magnetometer python, sensor fusion, machine learning sensors, diy metal detector, magnetic anomaly detection
+
+COMMENT REPLY TO GUSTAV (under his comment on the IMU video, after the video is live):
+@GustavBoye-cs9vz Your question inspired a whole video! I made this one specially for your project: 4 magnetometers + an IMU, why one sensor can't tell direction, and how to train the AI on sliding windows. Free code and 4 research papers are in the description: <link>
+Would love to hear how your build goes.
+
+PINNED COMMENT ON THE NEW VIDEO:
+This video was made for @GustavBoye-cs9vz, who asked on my IMU video how to use AI with 4 magnetometers to find which way to walk. Have a sensor project question? Leave it here and it might become the next video.
