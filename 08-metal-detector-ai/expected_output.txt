@@ -1,0 +1,6 @@
+1 magnetometer           windows: train 4645, test 1812 | closer/further: 51.9% | turn left/ahead/right: 43.4%
+4 magnetometers          windows: train 4645, test 1812 | closer/further: 85.4% | turn left/ahead/right: 70.6%
+4 magnetometers + IMU    windows: train 4645, test 1812 | closer/further: 84.9% | turn left/ahead/right: 75.6%
+
+Guessing the most common answer:
+  closer/further 51.4% | turn 44.3%
